@@ -21,7 +21,6 @@ pip install "rompy-xbeach @ git+https://github.com/rom-py/rompy-xbeach.git@outpu
 | Extra | Adds | Needed for |
 |---|---|---|
 | `extra` | [rompy-binary-datasources](https://github.com/rom-py/rompy-binary-datasources) | Using an in-memory xarray dataset as a data source ([`SourceCRSDataset`][rompy_xbeach.source.SourceCRSDataset]) |
-| `docs` | [rompy-docs](https://github.com/rom-py/rompy-docs) | Building these docs |
 | `dev` | pytest, ruff, coverage | Development |
 
 ```bash

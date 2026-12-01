@@ -35,9 +35,6 @@ dev = [
   "pytest",
   "ruff",
 ]
-docs = [
-  "rompy-docs @ git+https://github.com/rom-py/rompy-docs.git",
-]
 
 [project.scripts]
 rompy_xbeach = "rompy_xbeach.cli:app"

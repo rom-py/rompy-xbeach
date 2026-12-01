@@ -59,7 +59,7 @@ The [parameter index](../reference/parameters.md) and the reference pick up new 
 The docs are built with [ProperDocs](https://github.com/ProperDocs/properdocs) (a maintained fork of MkDocs 1.6), Material and mkdocstrings, using the shared configuration from [rompy-docs](https://github.com/rom-py/rompy-docs):
 
 ```bash
-pip install -e ".[docs,extra]"
+pip install -e ".[extra]" -r requirements-docs.txt
 properdocs serve -f mkdocs.yml              # live preview
 properdocs build --strict -f mkdocs.yml     # what CI runs
 rompy-docs check -f mkdocs.yml              # compare with the shared configuration
