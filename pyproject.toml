@@ -35,6 +35,9 @@ dev = [
   "pytest",
   "ruff",
 ]
+docs = [
+  "rompy-docs>=0.1",
+]
 
 [project.scripts]
 rompy_xbeach = "rompy_xbeach.cli:app"
