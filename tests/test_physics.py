@@ -424,17 +424,17 @@ def test_log_default_enabled_processes(caplog):
         "avalanching",
         "flow",
         "lwave",
-        "single_dir",
         "swave",
         "viscosity",
-        "wci",
-        "wind",
     ]
 
     for param in default_enabled_params:
-        assert param in caplog.text
-        assert "not explicitly set" in caplog.text
+        assert f"Parameter '{param}' not explicitly set" in caplog.text
         assert "will be ENABLED by XBeach default" in caplog.text
+
+    # XBeach 1.24 defaults wind and wci to 0; single_dir depends on the model and grid
+    for param in ["single_dir", "wci", "wind"]:
+        assert f"Parameter '{param}'" not in caplog.text
 
 
 def test_no_log_when_default_enabled_process_is_set(caplog):
@@ -543,23 +543,23 @@ def test_swave_true_without_nonh_wavemodel_no_warning(caplog):
 # =====================================================================================
 # Parameter component tests
 # =====================================================================================
-def test_nonh_with_nhq3d_parameter():
-    """Test that Nonh component can specify nhq3d parameter."""
-    physics = Physics(wavemodel=Nonh(nhq3d=True), swave=False)
+def test_nonh_with_nonhq3d_parameter():
+    """Test that Nonh component can specify the nonhq3d parameter."""
+    physics = Physics(wavemodel=Nonh(nonhq3d=True), swave=False)
     params = physics.params
 
     assert params["wavemodel"] == "nonh"
-    assert params["nhq3d"] == 1
+    assert params["nonhq3d"] == 1
     assert params["swave"] == 0
 
 
-def test_nonh_without_nhq3d_parameter():
-    """Test that Nonh component without nhq3d doesn't include it in params."""
+def test_nonh_without_nonhq3d_parameter():
+    """Test that Nonh component without nonhq3d doesn't include it in params."""
     physics = Physics(wavemodel=Nonh(), swave=False)
     params = physics.params
 
     assert params["wavemodel"] == "nonh"
-    assert "nhq3d" not in params
+    assert "nonhq3d" not in params
     assert params["swave"] == 0
 
 
