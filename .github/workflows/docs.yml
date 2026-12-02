@@ -3,7 +3,7 @@ name: Documentation
 on:
   push:
     branches:
-      - output  # Change to main after merge
+      - main
     paths:
       - 'docs/**'
       - 'src/**'
@@ -12,7 +12,7 @@ on:
       - '.github/workflows/docs.yml'
   pull_request:
     branches:
-      - output  # Change to main after merge
+      - main
     paths:
       - 'docs/**'
       - 'src/**'
@@ -87,9 +87,9 @@ jobs:
         with:
           path: site/
 
-  # Deployment job (only on push to output branch - change to main after merge)
+  # Deployment job (only on push to main)
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/output'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
