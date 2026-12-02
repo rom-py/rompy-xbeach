@@ -86,5 +86,5 @@ rompy-docs check -f mkdocs.yml              # compare with the shared configurat
 1. Create a branch from `output`.
 2. Make the change, with tests and docs.
 3. Run the tests, `ruff check` and the strict docs build.
-4. Add the change to the [changelog](changelog.md).
+4. Add the change to an Unreleased section at the top of the releases in [`HISTORY.rst`](https://github.com/rom-py/rompy-xbeach/blob/main/HISTORY.rst), under Breaking Changes, New Features or Bug Fixes.
 5. Open a pull request.

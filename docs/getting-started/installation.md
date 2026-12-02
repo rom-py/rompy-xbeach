@@ -10,12 +10,6 @@ rompy-xbeach needs Python 3.10 or later. It installs [rompy](https://rom-py.gith
 pip install rompy-xbeach
 ```
 
-These docs describe the development version, which has changed a lot since the last release (0.2.0). Until the next release, install it from GitHub:
-
-```bash
-pip install "rompy-xbeach @ git+https://github.com/rom-py/rompy-xbeach.git@output"
-```
-
 ### Optional extras
 
 | Extra | Adds | Needed for |

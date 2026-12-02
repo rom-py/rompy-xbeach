@@ -46,7 +46,7 @@ nav:
       - Parameter index: reference/parameters.md
   - Development:
       - Contributing: development/contributing.md
-      - Changelog: development/changelog.md
+      - Changelog: https://github.com/rom-py/rompy-xbeach/blob/main/HISTORY.rst
 
 theme:
   name: material

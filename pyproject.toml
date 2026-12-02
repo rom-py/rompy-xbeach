@@ -19,7 +19,7 @@ license = {text = "BSD 3-Clause License"}
 dependencies = [
   "pydantic-numpy",
   "rioxarray",
-  "rompy",
+  "rompy>=0.6.0",
   "oceantide",
   "typer",
 ]
@@ -87,9 +87,9 @@ xbeach = "rompy_xbeach.config:Config"
 regular_grid = "rompy_xbeach.interpolate:RegularGridInterpolator"
 
 [project.urls]
-bugs = "https://github.com/rom-py/rompy_xbeach/issues"
-changelog = "https://github.com/rom-py/rompy_xbeach/blob/master/changelog.md"
-homepage = "https://github.com/rom-py/rompy_xbeach"
+bugs = "https://github.com/rom-py/rompy-xbeach/issues"
+changelog = "https://github.com/rom-py/rompy-xbeach/blob/main/HISTORY.rst"
+homepage = "https://github.com/rom-py/rompy-xbeach"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
